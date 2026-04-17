@@ -1,0 +1,51 @@
+<svg width="1584" height="396" viewBox="0 0 1584 396" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#13233F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="20%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="zgrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1584" height="396" fill="url(#bg)"/>
+  <rect width="1584" height="396" fill="url(#glow)"/>
+
+  <path d="M0 70 C220 20, 440 120, 700 80 C980 30, 1200 110, 1584 70 L1584 0 L0 0 Z" fill="#FFFFFF" fill-opacity="0.05"/>
+  <path d="M0 360 C240 300, 470 390, 800 340 C1080 300, 1300 370, 1584 330 L1584 396 L0 396 Z" fill="#FFFFFF" fill-opacity="0.04"/>
+
+  <line x1="220" y1="-20" x2="680" y2="396" stroke="#EEF3FF" stroke-width="4" opacity="0.9"/>
+  <line x1="560" y1="396" x2="930" y2="80" stroke="#EEF3FF" stroke-width="4" opacity="0.9"/>
+  <line x1="870" y1="-10" x2="1215" y2="335" stroke="#EEF3FF" stroke-width="4" opacity="0.8"/>
+
+  <g stroke="url(#zgrad)" stroke-width="24" stroke-linecap="round" fill="none" transform="translate(470,95)">
+    <line x1="10" y1="0" x2="225" y2="0"/>
+    <line x1="225" y1="0" x2="25" y2="220"/>
+    <line x1="25" y1="220" x2="250" y2="220"/>
+  </g>
+
+  <text x="980" y="86" fill="#EAF2FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="700" font-size="70">Ali <tspan fill="#22D3EE">Zain</tspan></text>
+  <text x="980" y="132" fill="#EAF2FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="32">Founder &amp; CEO • Digital Creative Expert</text>
+
+  <text x="980" y="200" fill="#EAF2FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="50" font-weight="700">4+</text>
+  <text x="980" y="228" fill="#EAF2FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Years Experience</text>
+  <text x="1160" y="200" fill="#EAF2FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="50" font-weight="700">300+</text>
+  <text x="1160" y="228" fill="#EAF2FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Projects Delivered</text>
+  <text x="1388" y="200" fill="#EAF2FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="50" font-weight="700">4</text>
+  <text x="1338" y="228" fill="#EAF2FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Countries Served</text>
+
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#EAF2FF">
+    <rect x="920" y="262" rx="18" ry="18" width="200" height="40" fill="#AAB6D933" stroke="#22D3EE" stroke-width="3"/><text x="950" y="288">Web Development</text>
+    <rect x="1130" y="262" rx="18" ry="18" width="200" height="40" fill="#AAB6D933" stroke="#22D3EE" stroke-width="3"/><text x="1165" y="288">Brand Identity</text>
+    <rect x="1340" y="262" rx="18" ry="18" width="200" height="40" fill="#AAB6D933" stroke="#22D3EE" stroke-width="3"/><text x="1386" y="288">UI/UX Design</text>
+    <rect x="1025" y="312" rx="18" ry="18" width="200" height="40" fill="#AAB6D933" stroke="#22D3EE" stroke-width="3"/><text x="1100" y="338">SEO</text>
+    <rect x="1235" y="312" rx="18" ry="18" width="230" height="40" fill="#AAB6D933" stroke="#22D3EE" stroke-width="3"/><text x="1266" y="338">Social Media Marketing</text>
+  </g>
+
+  <text x="630" y="350" fill="#EAF2FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="600">zainexo.com</text>
+</svg>
